@@ -1,0 +1,12 @@
+- [x] Install 'natural' NLP library
+- [x] Create services/classifier.js with BayesClassifier for category and priority
+- [x] Train classifier with sample data
+- [x] Modify createTicket in ticketController.js to auto-classify and auto-assign
+- [x] Add classify and route endpoints in ticketController.js
+- [x] Update ticketRoutes.js with new routes
+- [x] Test the implementation
+- [x] Create Register.jsx component with registration form
+- [x] Modify App.jsx to toggle between Login and Register views
+- [x] Update Login.jsx to include link to Register view
+- [x] Update Register.jsx to include link to Login view and handle API call
+- [ ] Test user registration functionality
